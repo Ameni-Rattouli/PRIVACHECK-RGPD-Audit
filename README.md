@@ -93,33 +93,32 @@ flowchart TD
 ### 1. Dashboard
 
 <p align="center">
-  <img src="./docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="90%">
+  <img src="docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="90%">
 </p>
 
 ### 2. Audits
 
 <p align="center">
-  <img src="./docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="90%">
+  <img src="docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="90%">
 </p>
 
 ### 3. Audit Details
 
 <p align="center">
-  <img src="./docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="90%">
+  <img src="docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="90%">
 </p>
 
 ### 4. GDPR Chatbot
 
 <p align="center">
-  <img src="./docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="90%">
+  <img src="docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="90%">
 </p>
 
 ### 5. Regulatory Corpus
 
 <p align="center">
-  <img src="./docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="90%">
+  <img src="docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="90%">
 </p>
-
 ## 🛠️ Technology Stack
 
 | **Category**         | **Technologies**                      |
@@ -186,15 +185,10 @@ PRIVACHECK/
 
 ## 👩‍💻 Author
 
-\<p align="center">   \<strong>Ameni Rattouli\</strong> \</p>
+<p align="center">   <strong>Ameni Rattouli\</strong> </p>
 
-\<p align="center">   Data Science & Software Development Student \</p>
+<p align="center">   Data Science & Software Development Student </p>
 
-\<p align="center">   \<a href="[https://github.com/Ameni-Rattouli](https://github.com/Ameni-Rattouli)">     \<img src="[https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />   \</a>   \<a href="[https://www.linkedin.com/in/ameni-rattouli-168b07278/](https://www.linkedin.com/in/ameni-rattouli-168b07278/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Profile" />   \</a> \</p>
+<p align="center">   <a href="[https://github.com/Ameni-Rattouli](https://github.com/Ameni-Rattouli)">     <img src="[https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />   </a>   <a href="[https://www.linkedin.com/in/ameni-rattouli-168b07278/](https://www.linkedin.com/in/ameni-rattouli-168b07278/)">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Profile" />   </a> </p>
 
 ---
-
-\<p align="center">
-&#x20; \<strong>PRIVACHECK\</strong>\<br />
-&#x20; Making GDPR understanding smarter with AI.
-\</p>
