@@ -3,16 +3,17 @@
 ### AI-Powered GDPR Compliance Audit & Assistance Platform
 
 <p align="center">
-&#x20; <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" >
-&#x20; <img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" >
-&#x20; <img src="[https://img.shields.io/badge/RAG-AI%20Powered-6C63FF?style=for-the-badge](https://img.shields.io/badge/RAG-AI%20Powered-6C63FF?style=for-the-badge)" >
-&#x20; <img src="[https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge](https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge)" >
-<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge" alt="Hybrid RAG" />
+  <img src="https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge" alt="GDPR" />
+</p>
 
 <p align="center">
-&#x20; An intelligent platform that helps analyze privacy policies, identify potential GDPR compliance issues, and answer regulatory questions using Retrieval-Augmented Generation (RAG).
-<p>
+  An intelligent platform that helps analyze privacy policies, identify potential GDPR compliance issues, and answer regulatory questions using Retrieval-Augmented Generation (RAG).
+</p>
 
+---
 
 ## ✨ Overview
 
@@ -24,17 +25,17 @@ Its main objective is to make GDPR-related information more accessible through a
 
 ## 🚀 Key Features
 
-| Feature                      | Description                                                          |
-| ---------------------------- | -------------------------------------------------------------------- |
-| 📄 Document Analysis         | Upload and analyze privacy policy documents.                         |
-| 🔍 GDPR Auditing             | Identify potential compliance issues using predefined GDPR criteria. |
-| 🤖 AI Chatbot                | Ask questions about GDPR and receive contextual answers.             |
-| 🧠 Hybrid RAG                | Combine keyword-based and semantic retrieval.                        |
-| ⚡ RRF Fusion                 | Merge retrieval rankings using Reciprocal Rank Fusion.               |
-| 🎯 Cross-Encoder Reranking   | Improve the relevance of retrieved passages.                         |
-| 📚 Regulatory Knowledge Base | Retrieve information from GDPR regulatory documents.                 |
-| 📝 PDF Reports               | Generate structured reports containing audit findings.               |
-| 📌 Source Citations          | Provide references supporting generated answers.                     |
+| **Feature** | **Description** |
+|---|---|
+| 📄 Document Analysis | Upload and analyze privacy policy documents. |
+| 🔍 GDPR Auditing | Identify potential compliance issues using predefined GDPR criteria. |
+| 🤖 AI Chatbot | Ask questions about GDPR and receive contextual answers. |
+| 🧠 Hybrid RAG | Combine keyword-based and semantic retrieval. |
+| ⚡ RRF Fusion | Merge retrieval rankings using Reciprocal Rank Fusion. |
+| 🎯 Cross-Encoder Reranking | Improve the relevance of retrieved passages. |
+| 📚 Regulatory Knowledge Base | Retrieve information from GDPR regulatory documents. |
+| 📝 PDF Reports | Generate structured reports containing audit findings. |
+| 📌 Source Citations | Provide references supporting generated answers. |
 
 ## 🧠 Technical Architecture
 
@@ -44,20 +45,16 @@ PRIVACHECK uses an **Advanced Hybrid RAG architecture** to improve the relevance
 
 ```mermaid
 flowchart TD
-    A[User Question] --> B[Query Processing]
-    B --> C[Hybrid Retrieval]
-
-    C --> D[BM25 Retrieval]
-    C --> E[Dense Vector Retrieval]
-
-    D --> F[RRF Fusion]
-    E --> F
-
-    F --> G[Cross-Encoder Reranking]
-    G --> H[Relevant Context]
-    H --> I[LLM Generation]
-    I --> J[Citation Validation]
-    J --> K[Final Answer]
+    A["User Question"] --> B["Query Processing"]
+    B --> C["BM25 Retrieval"]
+    B --> D["Dense Retrieval"]
+    C --> E["Reciprocal Rank Fusion (RRF)"]
+    D --> E
+    E --> F["Cross-Encoder Reranking"]
+    F --> G["Relevant Context"]
+    G --> H["LLM Generation"]
+    H --> I["Citation Validation"]
+    I --> J["Final Answer"]
 ```
 
 ### Main Components
@@ -91,45 +88,55 @@ flowchart TD
 - Extract and process document content.
 - Prepare information for retrieval.
 
+---
 
-Application Screenshots
+## 🖥️ Application Screenshots
 
-1. Dashboard
-
-<p align="center">   <img src="docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="100%" > <p>
-
-2. Audits
-
-<p align="center">   <img src="docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="100%" > <p>
-
-3. Audit Details
-
-<p align="center">   <img src="docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="100%" > <p>
-
-4. GDPR Chatbot
-
-<p align="center">   <img src="docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="100%" > <p>
-
-5. Regulatory Corpus
+### 1. Dashboard
 
 <p align="center">
-  <img src="docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="100%" >
-<p>
+  <img src="docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="100%" />
+</p>
 
+### 2. Audits
+
+<p align="center">
+  <img src="docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="100%" />
+</p>
+
+### 3. Audit Details
+
+<p align="center">
+  <img src="docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="100%" />
+</p>
+
+### 4. GDPR Chatbot
+
+<p align="center">
+  <img src="docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="100%" />
+</p>
+
+### 5. Regulatory Corpus
+
+<p align="center">
+  <img src="docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="100%" />
+</p>
+
+---
 
 ## 🛠️ Technology Stack
 
-| Category             | Technologies                          |
-| -------------------- | ------------------------------------- |
-| Programming Language | Python                                |
-| Backend              | FastAPI                               |
-| Frontend             | HTML, CSS, JavaScript                 |
-| AI / NLP             | Sentence Transformers, LLMs           |
-| Retrieval            | BM25, Dense Retrieval                 |
-| Ranking              | Reciprocal Rank Fusion, Cross-Encoder |
-| Architecture         | Advanced Hybrid RAG                   |
-| Data Processing      | PDF / DOCX / TXT extraction           |
-| Reporting            | PDF Generation                        |
+| **Category** | **Technologies** |
+|---|---|
+| Programming Language | Python |
+| Backend | FastAPI |
+| Frontend | HTML, CSS, JavaScript |
+| AI / NLP | Sentence Transformers, LLMs |
+| Retrieval | BM25, Dense Retrieval |
+| Ranking | Reciprocal Rank Fusion, Cross-Encoder |
+| Architecture | Advanced Hybrid RAG |
+| Data Processing | PDF / DOCX / TXT extraction |
+| Reporting | PDF Generation |
 
 ## 📂 Project Structure
 
@@ -158,23 +165,18 @@ PRIVACHECK/
 ├── static/
 │   └── index.html
 │
+├── docs/
+│   └── screenshots/
+│       ├── dashboard.png
+│       ├── audits.png
+│       ├── +audits.png
+│       ├── chatbot.png
+│       └── corpus.png
+│
 ├── requirements.txt
 ├── .env.example
 └── README.md
 ```
-
-
-## 🖥️ Application Preview
-
-Add screenshots of your actual application in the `docs/screenshots/` directory.
-
-| Dashboard                        | GDPR Audit                           |
-| -------------------------------- | ------------------------------------ |
-| `docs/screenshots/dashboard.png` | `docs/screenshots/audit-results.png` |
-
-| AI Chatbot                     | Generated Report                    |
-| ------------------------------ | ----------------------------------- |
-| `docs/screenshots/chatbot.png` | `docs/screenshots/audit-report.png` |
 
 ## 🎯 Project Objectives
 
@@ -184,16 +186,25 @@ Add screenshots of your actual application in the `docs/screenshots/` directory.
 - Facilitate access to GDPR regulatory information.
 - Build an integrated AI-powered document analysis platform.
 
+---
 
+## 👩‍💻 Author
 
 **Ameni Rattouli**
 
 Data Science & Software Development Student
 
-
-
-
+<p align="center">
+  <a href="https://github.com/Ameni-Rattouli">
+    <img src="https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/ameni-rattouli-168b07278/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">   \<b>PRIVACHECK\</b> · Making GDPR understanding smarter with AI. \</p>
+<p align="center">
+  <b>PRIVACHECK</b> · Making GDPR understanding smarter with AI.
+</p>
