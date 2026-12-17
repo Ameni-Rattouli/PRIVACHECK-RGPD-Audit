@@ -2,9 +2,16 @@
 
 ### AI-Powered GDPR Compliance Audit & Assistance Platform
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI" />   \<img src="[https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge](https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge)" alt="Hybrid RAG" />   \<img src="[https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge](https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge)" alt="GDPR" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
+&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI" />
+&#x20; \<img src="[https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge](https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge)" alt="Hybrid RAG" />
+&#x20; \<img src="[https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge](https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge)" alt="GDPR" />
+\</p>
 
-\<p align="center">   An intelligent platform that helps analyze privacy policies, identify potential GDPR compliance issues, and answer regulatory questions using Retrieval-Augmented Generation (RAG). \</p>
+\<p align="center">
+&#x20; An intelligent platform that helps analyze privacy policies, identify potential GDPR compliance issues, and answer regulatory questions using Retrieval-Augmented Generation (RAG).
+\</p>
 
 ---
 
@@ -168,7 +175,6 @@ PRIVACHECK/
 │
 ├── requirements.txt
 ├── .env.example
-├── .gitignore
 └── README.md
 ```
 
