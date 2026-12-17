@@ -88,37 +88,36 @@ flowchart TD
 - Extract and process document content.
 - Prepare information for retrieval.
 
+## 🖥️ Application Screenshots
 
-🖥️ Application Screenshots
-
-1. Dashboard
+### 1. Dashboard
 
 <p align="center">
-  <img src="https://github.com/Ameni-Rattouli/PRIVACHECK-RGPD-Audit/raw/main/docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="90%" />
+  <img src="./docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="90%">
 </p>
 
-2. Audits
+### 2. Audits
 
 <p align="center">
-  <img src="https://github.com/Ameni-Rattouli/PRIVACHECK-RGPD-Audit/raw/main/docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="90%" />
+  <img src="./docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="90%">
 </p>
 
-3. Audit Details
+### 3. Audit Details
 
 <p align="center">
-  <img src="https://github.com/Ameni-Rattouli/PRIVACHECK-RGPD-Audit/raw/main/docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="90%" />
+  <img src="./docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="90%">
 </p>
 
-4. GDPR Chatbot
+### 4. GDPR Chatbot
 
 <p align="center">
-  <img src="https://github.com/Ameni-Rattouli/PRIVACHECK-RGPD-Audit/raw/main/docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="90%" />
+  <img src="./docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="90%">
 </p>
 
-5. Regulatory Corpus
+### 5. Regulatory Corpus
 
 <p align="center">
-  <img src="https://github.com/Ameni-Rattouli/PRIVACHECK-RGPD-Audit/raw/main/docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="90%" />
+  <img src="./docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="90%">
 </p>
 
 ## 🛠️ Technology Stack
