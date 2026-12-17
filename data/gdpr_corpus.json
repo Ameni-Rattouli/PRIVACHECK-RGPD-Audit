@@ -1,0 +1,52 @@
+[
+  {
+    "id": "RGPD Art. 5",
+    "title": "Article 5 — Principes relatifs au traitement",
+    "text": "Les données à caractère personnel doivent être traitées de manière licite, loyale et transparente. Elles doivent être collectées pour des finalités déterminées, explicites et légitimes, adéquates, pertinentes et limitées à ce qui est nécessaire. Elles doivent être exactes, conservées pendant une durée n'excédant pas celle nécessaire et protégées par des mesures appropriées."
+  },
+  {
+    "id": "RGPD Art. 6",
+    "title": "Article 6 — Licéité du traitement",
+    "text": "Le traitement n'est licite que si, et dans la mesure où, au moins une base juridique s'applique : consentement, exécution d'un contrat, obligation légale, intérêts vitaux, mission d'intérêt public ou intérêts légitimes, sous réserve des conditions prévues par le règlement."
+  },
+  {
+    "id": "RGPD Art. 7",
+    "title": "Article 7 — Conditions applicables au consentement",
+    "text": "Lorsque le traitement est fondé sur le consentement, le responsable du traitement doit être en mesure de démontrer que la personne concernée a donné son consentement. La demande de consentement doit être présentée sous une forme compréhensible et aisément accessible, en termes clairs et simples. La personne a le droit de retirer son consentement à tout moment."
+  },
+  {
+    "id": "RGPD Art. 12",
+    "title": "Article 12 — Transparence et modalités",
+    "text": "Le responsable du traitement prend des mesures appropriées pour fournir les informations visées aux articles 13 et 14 et procéder à toute communication au titre des articles 15 à 22 de façon concise, transparente, compréhensible et aisément accessible, en des termes clairs et simples."
+  },
+  {
+    "id": "RGPD Art. 13",
+    "title": "Article 13 — Informations à fournir lorsque les données sont collectées auprès de la personne",
+    "text": "Lorsque des données personnelles sont collectées auprès de la personne concernée, le responsable fournit notamment son identité et ses coordonnées, les finalités et la base juridique du traitement, les destinataires, la durée de conservation ou les critères utilisés, les droits de la personne et le droit d'introduire une réclamation auprès d'une autorité de contrôle."
+  },
+  {
+    "id": "RGPD Art. 15",
+    "title": "Article 15 — Droit d'accès",
+    "text": "La personne concernée a le droit d'obtenir du responsable du traitement la confirmation que des données personnelles la concernant sont ou ne sont pas traitées et, lorsqu'elles le sont, l'accès à ces données ainsi qu'aux informations prévues par le règlement."
+  },
+  {
+    "id": "RGPD Art. 16",
+    "title": "Article 16 — Droit de rectification",
+    "text": "La personne concernée a le droit d'obtenir du responsable du traitement, dans les meilleurs délais, la rectification des données à caractère personnel inexactes la concernant."
+  },
+  {
+    "id": "RGPD Art. 17",
+    "title": "Article 17 — Droit à l'effacement",
+    "text": "La personne concernée a le droit d'obtenir du responsable du traitement l'effacement, dans les meilleurs délais, de données à caractère personnel la concernant dans les conditions prévues par le règlement."
+  },
+  {
+    "id": "RGPD Art. 30",
+    "title": "Article 30 — Registre des activités de traitement",
+    "text": "Chaque responsable du traitement et, le cas échéant, son représentant tient un registre des activités de traitement effectuées sous sa responsabilité, comprenant les informations prévues par le règlement."
+  },
+  {
+    "id": "RGPD Art. 32",
+    "title": "Article 32 — Sécurité du traitement",
+    "text": "Compte tenu de l'état des connaissances, des coûts de mise en œuvre et de la nature, de la portée, du contexte et des finalités du traitement, le responsable et le sous-traitant mettent en œuvre des mesures techniques et organisationnelles appropriées afin de garantir un niveau de sécurité adapté au risque."
+  }
+]

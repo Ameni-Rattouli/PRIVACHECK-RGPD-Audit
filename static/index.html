@@ -1,0 +1,757 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PRIVACHECK — Audit RGPD</title>
+
+<style>
+:root{--navy:#071a3b;--blue:#0866ee;--ink:#10213f;--muted:#71809a;--line:#e5ebf5;--bg:#f4f7fc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font:14px Inter,Segoe UI,Arial,sans-serif;color:var(--ink)}
+button,input,textarea{font:inherit}
+button{cursor:pointer;border:0}
+.app{display:flex;min-height:100vh}
+.side{width:238px;background:linear-gradient(180deg,#061632,#092654);color:#fff;padding:22px 15px;display:flex;flex-direction:column;flex-shrink:0}
+.brand{padding:8px 7px 28px;text-align:center}
+.logo{width:64px;height:64px;border:3px solid #1688ff;border-radius:20px 20px 25px 25px;display:grid;place-items:center;margin:auto auto 10px;font-size:35px;color:#65baff;transform:rotate(0deg);box-shadow:0 0 25px #0877ff66}
+.brand strong{font-size:22px;letter-spacing:-.8px}
+.brand strong span{color:#2296ff}
+.brand small{display:block;color:#b9c8df;margin-top:4px}
+.nav{display:grid;gap:7px}
+.nav button{color:#dce7f7;background:transparent;text-align:left;padding:13px 14px;border-radius:12px}
+.nav button.active,.nav button:hover{background:#075ce0;color:#fff}
+.nav b{display:inline-block;width:27px;font-size:17px}
+.side-note{margin-top:auto;background:#102d5b;border-radius:15px;padding:17px;color:#c4d4eb;line-height:1.5}
+.side-note strong{display:block;color:white;margin-bottom:6px}
+.main{flex:1;min-width:0;padding:18px 24px 30px}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.search{background:white;border:1px solid var(--line);border-radius:30px;padding:13px 18px;width:min(520px,65%);color:#71809a}
+.user{font-weight:600}
+.hero{background:linear-gradient(110deg,#061a3c,#0756bc 72%,#0b83f2);border-radius:20px;color:#fff;padding:30px 34px;display:flex;justify-content:space-between;align-items:center;min-height:190px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #ffffff24;border-radius:50%;right:9%;top:-60px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff08}
+.hero h1{font-size:38px;margin:0 0 8px;letter-spacing:-1px}
+.hero p{font-size:16px;color:#d7e8ff;margin:0 0 18px}
+.hero .tag{font-size:12px;color:#c6e3ff}
+.hero-symbol{font-size:95px;z-index:1;margin-right:8%}
+.btn{background:linear-gradient(90deg,#0864ee,#1689ff);color:#fff;border-radius:10px;padding:12px 18px;font-weight:700;box-shadow:0 5px 14px #0864ee22}
+.btn.secondary{background:#eef5ff;color:#075bd3;box-shadow:none}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:16px 0}
+.stat,.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 5px 18px #18345c08}
+.stat{display:flex;align-items:center;gap:13px}
+.stat-icon{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:22px;background:#eaf3ff;color:#0866ee}
+.stat:nth-child(2) .stat-icon{background:#e7fbf2;color:#0aa86b}
+.stat:nth-child(3) .stat-icon{background:#fff3e6;color:#f28a13}
+.stat:nth-child(4) .stat-icon{background:#f1eaff;color:#8149e8}
+.stat strong{font-size:24px;display:block}
+.stat small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.45fr .9fr 1fr;gap:14px}
+.panel h2{font-size:16px;margin:0 0 15px}
+.muted{color:var(--muted)}
+.upload{border:2px dashed #a9c9ff;border-radius:14px;background:#f7faff;padding:24px;text-align:center;margin:12px 0;color:#23518d}
+.upload input{max-width:100%;margin-top:12px}
+.textarea{width:100%;min-height:112px;border:1px solid #d8e2f1;border-radius:10px;padding:12px;resize:vertical}
+.field{width:100%;padding:12px;border:1px solid #d8e2f1;border-radius:10px}
+.result{margin-top:14px;padding:14px;border-radius:12px;background:#f4f8ff;border:1px solid #dbe8ff;display:none}
+.result.show{display:block}
+.meter{width:132px;height:132px;border-radius:50%;border:12px solid #d9f5e8;border-top-color:#0ab578;border-right-color:#0ab578;display:grid;place-items:center;margin:10px auto 18px}
+.meter strong{font-size:22px;text-align:center}
+.legend{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #eef1f6}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:#0ab578}
+.dot.orange{background:#f59e0b}
+.dot.red{background:#ef4444}
+.chat-loading{display:flex;align-items:center;gap:10px;color:#52627a}.chat-loading small{color:#71809a}.chat-spinner{width:16px;height:16px;flex:0 0 16px;border:2px solid #d8e2f0;border-top-color:#315fba;border-radius:50%;animation:privacheck-spin .8s linear infinite}@keyframes privacheck-spin{to{transform:rotate(360deg)}}
+.chatbox{height:250px;overflow:auto;background:#f7f9fd;border-radius:12px;padding:12px;margin-bottom:10px;white-space:pre-wrap;line-height:1.5}
+.bubble{background:#e8f1ff;padding:10px 12px;border-radius:12px;margin:7px 0;max-width:95%}
+.bubble.user{background:#0866ee;color:white;margin-left:auto}
+.chatrow{display:flex;gap:7px}
+.chatrow input{min-width:0;flex:1}
+.lower{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;margin-top:14px}
+.table{width:100%;border-collapse:collapse}
+.table td,.table th{text-align:left;padding:11px 7px;border-bottom:1px solid #edf1f6;font-size:13px}
+.table th{color:#73819a}
+.pill{border-radius:20px;padding:5px 9px;background:#fff3df;color:#bd7100;font-size:11px}
+.ref{padding:11px 0;border-bottom:1px solid #edf1f6}
+.page{display:none}
+.page.active{display:block}
+.section-title{margin:8px 0 15px}
+.finding{padding:10px;border-bottom:1px solid #e9eef6}
+.finding strong{display:block;margin-bottom:4px}
+.foot{font-size:11px;color:#8290a6;margin-top:14px;line-height:1.5}
+@media(max-width:1100px){
+.grid{grid-template-columns:1fr 1fr}
+.grid .chat-panel{grid-column:1/-1}
+.stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:720px){
+.side{width:68px;padding:12px 8px}
+.brand strong,.brand small,.nav span,.side-note{display:none}
+.brand{padding:8px 0 20px}
+.logo{width:46px;height:46px;font-size:24px}
+.nav button{text-align:center;padding:12px 5px}
+.nav b{width:auto}
+.main{padding:12px}
+.hero{padding:22px}
+.hero h1{font-size:26px}
+.hero-symbol{display:none}
+.grid,.lower{grid-template-columns:1fr}
+.stats{gap:8px}
+.stat{padding:12px}
+.stat strong{font-size:20px}
+}
+</style>
+</head>
+
+<body>
+<div class="app">
+
+<aside class="side">
+<div class="brand">
+<div class="logo">✓</div>
+<strong>PRIVA<span>CHECK</span></strong>
+<small>GDPR Audit Assistant</small>
+</div>
+
+<nav class="nav">
+<button class="active" data-page="dashboard"><b>⌂</b><span>Dashboard</span></button>
+<button data-page="audit"><b>＋</b><span>Nouvel audit</span></button>
+<button data-page="history"><b>◷</b><span>Mes audits</span></button>
+<button data-page="chat"><b>●</b><span>Chatbot RGPD</span></button>
+<button data-page="corpus"><b>▤</b><span>Corpus réglementaire</span></button>
+</nav>
+
+<div class="side-note">
+<strong>🛡 Conformité RGPD</strong>
+Votre confiance, notre priorité.<br>
+<small>Prototype local de démonstration</small>
+</div>
+</aside>
+
+<main class="main">
+
+<div class="top">
+<div class="search">⌕　Rechercher une fonctionnalité...</div>
+<div class="user">🔔　 Administrateur</div>
+</div>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="page active">
+
+<div class="hero">
+<div>
+<div class="tag">ANALYSEZ · VÉRIFIEZ · PROTÉGEZ VOS DONNÉES</div>
+<h1>PRIVA<span style="color:#54b4ff">CHECK</span></h1>
+<p>Votre assistant intelligent pour auditer vos documents<br>et identifier les points à vérifier au regard du RGPD.</p>
+<button class="btn" onclick="showPage('audit')">▶　Lancer un nouvel audit　→</button>
+</div>
+<div class="hero-symbol">🛡️</div>
+</div>
+
+<!-- STATISTIQUES -->
+<div class="stats">
+
+<div class="stat">
+<div class="stat-icon">▤</div>
+<div>
+<strong id="countAudits">0</strong>
+<small>Audits réalisés</small>
+</div>
+</div>
+
+<div class="stat">
+<div class="stat-icon">✓</div>
+<div>
+<strong id="avgCompliance">—</strong>
+<small>Conformité moyenne</small>
+</div>
+</div>
+
+<div class="stat">
+<div class="stat-icon">⚠</div>
+<div>
+<strong id="pointsToCheck">—</strong>
+<small>Points à vérifier</small>
+</div>
+</div>
+
+<div class="stat">
+<div class="stat-icon">⚖</div>
+<div>
+<strong>10</strong>
+<small>Références locales</small>
+</div>
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="panel">
+<h2>🚀　Lancer un nouvel audit</h2>
+<p class="muted">Importez un document ou collez un texte juridique à analyser.</p>
+
+<div class="upload">
+☁️<br>
+<b>Glissez votre fichier ici ou parcourez</b><br>
+<small>Formats acceptés : PDF, DOCX, TXT</small><br>
+<input id="file" type="file" accept=".pdf,.docx,.txt">
+</div>
+
+<textarea id="auditText" class="textarea" placeholder="Ou collez ici votre politique de confidentialité..."></textarea>
+<br><br>
+<button class="btn" onclick="runAudit()">Analyser maintenant →</button>
+<div id="auditResult" class="result"></div>
+</div>
+
+<div class="panel">
+<h2>État de conformité</h2>
+
+<div class="meter">
+<strong id="dashboardScore">—</strong>
+</div>
+
+<p class="muted" style="text-align:center">Résultats indicatifs calculés à partir des audits enregistrés.</p>
+
+<div class="legend">
+<span><i class="dot"></i>Mentions repérées</span>
+<b id="mentionsCount">0</b>
+</div>
+
+<div class="legend">
+<span><i class="dot orange"></i>À vérifier</span>
+<b id="reviewCount">0</b>
+</div>
+
+<div class="legend">
+<span><i class="dot red"></i>Non déterminé</span>
+<b id="unknownCount">0</b>
+</div>
+</div>
+
+<div class="panel chat-panel">
+<h2>💬　Chatbot RGPD</h2>
+<div class="chatbox" id="chatDash">
+<div class="bubble">Bonjour ! Je suis l’assistant documentaire PRIVACHECK. Je réponds à partir des références réglementaires indexées et j’indique les sources utilisées.</div>
+</div>
+<div class="chatrow">
+<input id="dashQuestion" class="field" placeholder="Posez votre question...">
+<button class="btn" onclick="sendChat('dashQuestion','chatDash')">➤</button>
+</div>
+</div>
+
+</div>
+
+<div class="lower">
+
+<div class="panel">
+<h2>◷　Mes derniers audits</h2>
+<div id="recentAudits" class="muted">Aucun audit pour le moment.</div>
+</div>
+
+<div class="panel">
+<h2>▤　Corpus réglementaire</h2>
+<div class="ref">
+<b>🇪🇺 Règlement général sur la protection des données</b><br>
+<small class="muted">Articles 5, 6, 7, 12, 13, 15, 16, 17, 30 et 32 — extrait de démonstration</small>
+</div>
+<div class="ref">
+<b>CNIL — Guides pratiques</b><br>
+<small class="muted">À ajouter au corpus documentaire dans une prochaine version.</small>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- NOUVEL AUDIT -->
+<section id="audit" class="page">
+<h1 class="section-title">Nouvel audit</h1>
+
+<div class="panel">
+<h2>Importer un document</h2>
+<p class="muted">Le prototype accepte les fichiers PDF, DOCX et TXT.</p>
+
+<input id="file2" type="file" accept=".pdf,.docx,.txt">
+<br><br>
+
+<textarea id="auditText2" class="textarea" placeholder="Collez le texte à analyser..."></textarea>
+<br><br>
+
+<button class="btn" onclick="runAudit(true)">Démarrer l'analyse</button>
+<div id="auditResult2" class="result"></div>
+
+<hr style="border:0;border-top:1px solid #e5ebf5;margin:22px 0">
+
+<h2>Résumé du document</h2>
+<p class="muted">Collez le texte à résumer ou importez un document dans le module de résumé.</p>
+
+<button class="btn secondary" onclick="summarizeAuditText()">Résumer le texte collé</button>
+<button class="btn secondary" onclick="summarizeAuditFile()">Résumer le fichier sélectionné</button>
+
+<div id="summaryResult" class="result"></div>
+</div>
+</section>
+
+<!-- HISTORIQUE -->
+<section id="history" class="page">
+<h1 class="section-title">Historique des audits</h1>
+<div class="panel">
+<div id="historyTable">Chargement...</div>
+</div>
+</section>
+
+<!-- CHATBOT -->
+<section id="chat" class="page">
+<h1 class="section-title">Assistant documentaire RGPD</h1>
+
+<div class="panel">
+<p class="muted">Posez une question sur le RGPD. Le chatbot utilise une recherche hybride, un reranking et des réponses fondées sur les passages retrouvés dans le corpus réglementaire.</p>
+
+<div class="chatbox" style="height:390px" id="chatFull">
+<div class="bubble">Bonjour ! Posez une question sur le RGPD. Mes réponses sont construites à partir des passages retrouvés dans le corpus et accompagnées de références.</div>
+</div>
+
+<label style="display:block;margin:8px 0;color:#52627a">
+<input type="checkbox" id="useWebSearch">
+Compléter avec une recherche Web sur CNIL, EUR-Lex et EDPB
+</label>
+
+<div class="chatrow">
+<input id="fullQuestion" class="field" placeholder="Ex. Quelles informations doivent figurer dans une politique ?">
+<button class="btn" onclick="sendChat('fullQuestion','chatFull')">Envoyer</button>
+</div>
+</div>
+</section>
+
+<!-- CORPUS -->
+<section id="corpus" class="page">
+<h1 class="section-title">Corpus réglementaire</h1>
+
+<div class="panel">
+<p class="muted">Références intégrées localement pour tester la recherche documentaire.</p>
+
+<div id="corpusList">Chargement...</div>
+
+<div style="margin-top:18px;padding:14px;background:#f6f9ff;border-radius:12px">
+<b>Ajouter une source au corpus local</b>
+<p class="muted">Importez un PDF, DOCX ou TXT pour l’utiliser dans les prochaines réponses du chatbot.</p>
+
+<input id="knowledgeFile" type="file" accept=".pdf,.docx,.txt">
+<button class="btn" onclick="uploadKnowledge()">Ajouter au corpus</button>
+<div id="knowledgeResult" class="muted" style="margin-top:8px"></div>
+</div>
+
+<p class="foot">Corpus de démonstration : extraits synthétiques/paraphrasés des dispositions du RGPD. Pour un projet académique final, intégrer les textes officiels complets et conserver les références exactes.</p>
+</div>
+</section>
+
+<div class="foot">
+PRIVACHECK — Prototype local académique. Les résultats sont indicatifs et ne constituent ni une certification ni un avis juridique.
+</div>
+
+</main>
+</div>
+
+<script>
+const API = '';
+
+function showPage(id) {
+    document.querySelectorAll('.page').forEach(x => x.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+
+    document.querySelectorAll('.nav button').forEach(x => {
+        x.classList.toggle('active', x.dataset.page === id);
+    });
+
+    if (id === 'history') loadHistory();
+    if (id === 'corpus') loadCorpus();
+}
+
+document.querySelectorAll('.nav button').forEach(b => {
+    b.onclick = () => showPage(b.dataset.page);
+});
+
+function esc(s) {
+    return String(s ?? '').replace(/[&<>"']/g, c => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+    }[c]));
+}
+
+// LANCEMENT D'UN AUDIT
+async function runAudit(second = false) {
+    let file = document.getElementById(second ? 'file2' : 'file').files[0];
+    let text = document.getElementById(second ? 'auditText2' : 'auditText').value;
+    let box = document.getElementById(second ? 'auditResult2' : 'auditResult');
+
+    box.classList.add('show');
+    box.innerHTML = 'Analyse en cours...';
+
+    try {
+        let res;
+
+        if (file) {
+            let fd = new FormData();
+            fd.append('file', file);
+
+            res = await fetch(API + '/api/audit/upload', {
+                method: 'POST',
+                body: fd
+            });
+        } else {
+            res = await fetch(API + '/api/audit/text', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({text})
+            });
+        }
+
+        let data = await res.json();
+
+        if (!res.ok) throw Error(data.detail || 'Erreur');
+
+        box.innerHTML = `
+            <h3>Résultat du pré-audit</h3>
+            <p><b>${esc(data.summary)}</b></p>
+            <p>${data.score}% de critères avec une mention repérée (indicateur exploratoire)</p>
+            ${(data.result.findings || []).map(f => `
+                <div class="finding">
+                    <strong>${esc(f.criterion)} — ${esc(f.status)}</strong>
+                    <small>${esc(f.explanation)}</small>
+                </div>
+            `).join('')}
+            <p class="foot">${esc(data.result.caution)}</p>
+            <button class="btn" onclick="downloadReport('${data.id}')">Télécharger le rapport PDF</button>
+        `;
+
+        await loadDashboard();
+
+    } catch (e) {
+        box.innerHTML = '<b>Erreur :</b> ' + esc(e.message);
+    }
+}
+
+// TELECHARGER LE RAPPORT
+async function downloadReport(id) {
+    window.open('/api/report/' + encodeURIComponent(id), '_blank');
+}
+
+// CHATBOT RGPD
+async function sendChat(inputId, boxId) {
+    let input = document.getElementById(inputId);
+    let q = input.value.trim();
+
+    if (!q) return;
+
+    let box = document.getElementById(boxId);
+
+    box.innerHTML += `<div class="bubble user">${esc(q)}</div>`;
+    input.value = '';
+
+    const loadingId = 'chatLoading-' + Math.random().toString(36).slice(2);
+    box.innerHTML += `
+        <div class="bubble chat-loading" id="${loadingId}" role="status" aria-live="polite">
+            <span class="chat-spinner" aria-hidden="true"></span>
+            <span><b>PRIVACHECK analyse votre question…</b><br>
+            <small>Compréhension, recherche si nécessaire et préparation de la réponse.</small></span>
+        </div>
+    `;
+
+    box.scrollTop = box.scrollHeight;
+
+    try {
+        let r = await fetch('/api/chat', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({
+                question: q,
+                use_local_database: true,
+                use_web_search: !!document.getElementById('useWebSearch')?.checked
+            })
+        });
+
+        let d = await r.json();
+
+        if (!r.ok) throw Error(d.detail || 'Erreur');
+
+        let loading = document.getElementById(loadingId);
+        if (loading) loading.remove();
+
+        let refs = (d.references || []).map(x => `
+            <div style="margin-top:7px;padding-top:7px;border-top:1px solid #d9e5f5">
+                <b>${esc(x.title)}</b><br>
+                <small>${esc(x.source || 'Corpus RGPD')}${x.page ? ' · page ' + esc(x.page) : ''} · ${esc(x.chunk_id || '')}</small>
+            </div>
+        `).join('');
+
+        let correction = d.corrected_question ? `
+            <div style="margin-bottom:8px;padding:7px 9px;background:#f0f5ff;border-radius:8px;color:#405577;font-size:12px">
+                <b>Question comprise :</b> ${esc(d.corrected_question)}
+            </div>` : '';
+
+        let meta = `
+            <div style="margin-top:9px;color:#71809a;font-size:11px">
+                Mode : ${esc(d.mode || 'RAG')} ·
+                ${esc(d.retrieval || 'Recherche hybride')} ·
+                ${Number(d.sources_count || 0)} source(s)
+            </div>
+        `;
+
+        box.innerHTML += `
+            <div class="bubble">
+                ${correction}
+                <div>${esc(d.answer).replace(/\n/g, '<br>')}</div>
+                ${refs ? `<div style="margin-top:10px"><b>Sources consultées</b>${refs}</div>` : ''}
+                ${meta}
+            </div>
+        `;
+
+    } catch (e) {
+        let loading = document.getElementById(loadingId);
+        if (loading) loading.remove();
+
+        box.innerHTML += `<div class="bubble">Une erreur est survenue : ${esc(e.message)}</div>`;
+    }
+
+    box.scrollTop = box.scrollHeight;
+}
+
+// AJOUTER UN DOCUMENT AU CORPUS
+async function uploadKnowledge() {
+    const f = document.getElementById('knowledgeFile').files[0];
+    const box = document.getElementById('knowledgeResult');
+
+    if (!f) {
+        box.textContent = 'Sélectionnez un document.';
+        return;
+    }
+
+    const fd = new FormData();
+    fd.append('file', f);
+
+    box.textContent = 'Import en cours...';
+
+    try {
+        const r = await fetch('/api/documents/upload', {
+            method: 'POST',
+            body: fd
+        });
+
+        const d = await r.json();
+
+        if (!r.ok) throw Error(d.detail || 'Erreur');
+
+        box.textContent = d.message + ' (' + d.characters + ' caractères)';
+
+    } catch (e) {
+        box.textContent = 'Erreur : ' + e.message;
+    }
+}
+
+// RESUME D'UN FICHIER
+async function summarizeAuditFile() {
+    const f = document.getElementById('file2').files[0];
+    const box = document.getElementById('summaryResult');
+
+    box.classList.add('show');
+
+    if (!f) {
+        box.textContent = 'Sélectionnez d’abord un fichier dans le champ du nouvel audit.';
+        return;
+    }
+
+    const fd = new FormData();
+    fd.append('file', f);
+
+    box.textContent = 'Résumé du fichier en cours...';
+
+    try {
+        const r = await fetch('/api/summarize/upload', {
+            method: 'POST',
+            body: fd
+        });
+
+        const d = await r.json();
+
+        if (!r.ok) throw Error(d.detail || 'Erreur');
+
+        box.innerHTML = '<b>' + esc(d.document_name) + ' — ' + esc(d.mode) +
+            '</b><p>' + esc(d.summary).replace(/\n/g, '<br>') + '</p>';
+
+    } catch (e) {
+        box.textContent = 'Erreur : ' + e.message;
+    }
+}
+
+// RESUME D'UN TEXTE
+async function summarizeAuditText() {
+    const text = document.getElementById('auditText2').value;
+    const box = document.getElementById('summaryResult');
+
+    box.classList.add('show');
+    box.textContent = 'Résumé en cours...';
+
+    try {
+        const r = await fetch('/api/summarize', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({text, style: 'structured'})
+        });
+
+        const d = await r.json();
+
+        if (!r.ok) throw Error(d.detail || 'Erreur');
+
+        box.innerHTML = '<b>Mode : ' + esc(d.mode) +
+            '</b><p>' + esc(d.summary).replace(/\n/g, '<br>') + '</p>';
+
+    } catch (e) {
+        box.textContent = 'Erreur : ' + e.message;
+    }
+}
+
+// HISTORIQUE DES AUDITS
+async function loadHistory() {
+    try {
+        let r = await fetch('/api/audits');
+        let rows = await r.json();
+
+        document.getElementById('historyTable').innerHTML = rows.length
+            ? `<table class="table">
+                <tr>
+                    <th>Document</th>
+                    <th>Date</th>
+                    <th>Indicateur</th>
+                    <th>Action</th>
+                </tr>
+                ${rows.map(x => `
+                    <tr>
+                        <td>${esc(x.name)}</td>
+                        <td>${esc(x.date)}</td>
+                        <td>${x.score}%</td>
+                        <td>
+                            <button class="btn secondary" onclick="downloadReport('${esc(x.id)}')">PDF</button>
+                        </td>
+                    </tr>
+                `).join('')}
+            </table>`
+            : 'Aucun audit enregistré.';
+
+    } catch (e) {
+        document.getElementById('historyTable').textContent =
+            'Erreur de chargement de l’historique.';
+        console.error(e);
+    }
+}
+
+// CORPUS REGLEMENTAIRE
+async function loadCorpus() {
+    try {
+        let r = await fetch('/api/references');
+        let rows = await r.json();
+
+        document.getElementById('corpusList').innerHTML = rows.map(x => `
+            <div class="ref">
+                <b>${esc(x.title)}</b>
+                <p class="muted">${esc(x.text)}</p>
+            </div>
+        `).join('');
+
+    } catch (e) {
+        document.getElementById('corpusList').textContent =
+            'Erreur de chargement du corpus.';
+    }
+}
+
+// DASHBOARD : STATISTIQUES ET HISTORIQUE
+async function loadDashboard() {
+    try {
+        const response = await fetch('/api/audits');
+
+        if (!response.ok) {
+            throw new Error('Impossible de récupérer les audits');
+        }
+
+        const rows = await response.json();
+
+        // Nombre total d'audits
+        document.getElementById('countAudits').textContent = rows.length;
+
+        // Calcul du score moyen
+        const scores = rows
+            .map(audit => audit.score)
+            .filter(score =>
+                score !== null &&
+                score !== undefined &&
+                score !== '' &&
+                Number.isFinite(Number(score))
+            )
+            .map(Number);
+
+        const average = scores.length
+            ? scores.reduce((total, score) => total + score, 0) / scores.length
+            : 0;
+
+        document.getElementById('avgCompliance').textContent =
+            average.toFixed(1) + ' %';
+
+        document.getElementById('dashboardScore').textContent =
+            average.toFixed(1) + '%';
+
+        // Compter les mentions et les points à vérifier
+        let mentions = 0;
+        let toCheck = 0;
+        let unknown = 0;
+
+        rows.forEach(audit => {
+            const findings = audit.result?.findings || [];
+
+            findings.forEach(finding => {
+                if (finding.level === 'ok') {
+                    mentions++;
+                } else if (finding.level === 'review') {
+                    toCheck++;
+                } else {
+                    unknown++;
+                }
+            });
+        });
+
+        // Afficher les statistiques
+        document.getElementById('pointsToCheck').textContent = toCheck;
+        document.getElementById('mentionsCount').textContent = mentions;
+        document.getElementById('reviewCount').textContent = toCheck;
+        document.getElementById('unknownCount').textContent = unknown;
+
+        // Afficher les quatre derniers audits
+        document.getElementById('recentAudits').innerHTML =
+            rows.slice(0, 4).map(audit => `
+                <div class="ref">
+                    <b>${esc(audit.name)}</b><br>
+                    <small class="muted">
+                        ${esc(audit.date)} · ${audit.score}% indicatif
+                    </small>
+                </div>
+            `).join('') || 'Aucun audit pour le moment.';
+
+    } catch (error) {
+        console.error('Erreur Dashboard :', error);
+    }
+}
+
+// CHARGEMENT INITIAL DU DASHBOARD
+fetch('/api/health')
+    .then(response => {
+        if (!response.ok) throw new Error('Backend indisponible');
+        return response.json();
+    })
+    .then(() => loadDashboard())
+    .catch(error => console.error('Erreur de connexion :', error));
+
+</script>
+</body>
+</html>

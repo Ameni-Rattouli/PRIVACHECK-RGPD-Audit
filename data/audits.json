@@ -1,0 +1,440 @@
+[
+  {
+    "id": "679a0ab5",
+    "name": "Déclaration de confidentialité Microsoft – Protection des données personnelles Microsoft.pdf",
+    "date": "06/12/2026 10:14",
+    "score": 100,
+    "status": "À vérifier",
+    "summary": "6 critères sur 6 présentent une mention détectable dans le texte fourni.",
+    "result": {
+      "score": 100,
+      "findings": [
+        {
+          "criterion": "Finalités du traitement",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        },
+        {
+          "criterion": "Base légale",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        },
+        {
+          "criterion": "Durée de conservation",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        },
+        {
+          "criterion": "Destinataires",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        },
+        {
+          "criterion": "Droits des personnes",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        },
+        {
+          "criterion": "Contact du responsable",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        }
+      ],
+      "references": [
+        {
+          "id": "RGPD Art. 12",
+          "title": "Article 12 — Transparence et modalités",
+          "text": "Le responsable du traitement prend des mesures appropriées pour fournir les informations visées aux articles 13 et 14 et procéder à toute communication au titre des articles 15 à 22 de façon concise, transparente, compréhensible et aisément accessible, en des termes clairs et simples."
+        },
+        {
+          "id": "RGPD Art. 15",
+          "title": "Article 15 — Droit d'accès",
+          "text": "La personne concernée a le droit d'obtenir du responsable du traitement la confirmation que des données personnelles la concernant sont ou ne sont pas traitées et, lorsqu'elles le sont, l'accès à ces données ainsi qu'aux informations prévues par le règlement."
+        },
+        {
+          "id": "RGPD Art. 13",
+          "title": "Article 13 — Informations à fournir lorsque les données sont collectées auprès de la personne",
+          "text": "Lorsque des données personnelles sont collectées auprès de la personne concernée, le responsable fournit notamment son identité et ses coordonnées, les finalités et la base juridique du traitement, les destinataires, la durée de conservation ou les critères utilisés, les droits de la personne et le droit d'introduire une réclamation auprès d'une autorité de contrôle."
+        },
+        {
+          "id": "RGPD Art. 6",
+          "title": "Article 6 — Licéité du traitement",
+          "text": "Le traitement n'est licite que si, et dans la mesure où, au moins une base juridique s'applique : consentement, exécution d'un contrat, obligation légale, intérêts vitaux, mission d'intérêt public ou intérêts légitimes, sous réserve des conditions prévues par le règlement."
+        }
+      ],
+      "summary": "6 critères sur 6 présentent une mention détectable dans le texte fourni.",
+      "caution": "Ce résultat est un pré-diagnostic automatique. Une mention détectée ne prouve pas la conformité et une information non repérée ne prouve pas une violation. Une revue humaine du contexte complet est indispensable."
+    }
+  },
+  {
+    "id": "e9522f7a",
+    "name": "01_Privacy Notice job applicants.pdf",
+    "date": "06/12/2026 10:11",
+    "score": 17,
+    "status": "À vérifier",
+    "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+    "result": {
+      "score": 17,
+      "findings": [
+        {
+          "criterion": "Finalités du traitement",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Base légale",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Durée de conservation",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Destinataires",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Droits des personnes",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Contact du responsable",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        }
+      ],
+      "references": [
+        {
+          "id": "RGPD Art. 13",
+          "title": "Article 13 — Informations à fournir lorsque les données sont collectées auprès de la personne",
+          "text": "Lorsque des données personnelles sont collectées auprès de la personne concernée, le responsable fournit notamment son identité et ses coordonnées, les finalités et la base juridique du traitement, les destinataires, la durée de conservation ou les critères utilisés, les droits de la personne et le droit d'introduire une réclamation auprès d'une autorité de contrôle."
+        },
+        {
+          "id": "RGPD Art. 12",
+          "title": "Article 12 — Transparence et modalités",
+          "text": "Le responsable du traitement prend des mesures appropriées pour fournir les informations visées aux articles 13 et 14 et procéder à toute communication au titre des articles 15 à 22 de façon concise, transparente, compréhensible et aisément accessible, en des termes clairs et simples."
+        },
+        {
+          "id": "RGPD Art. 6",
+          "title": "Article 6 — Licéité du traitement",
+          "text": "Le traitement n'est licite que si, et dans la mesure où, au moins une base juridique s'applique : consentement, exécution d'un contrat, obligation légale, intérêts vitaux, mission d'intérêt public ou intérêts légitimes, sous réserve des conditions prévues par le règlement."
+        },
+        {
+          "id": "RGPD Art. 5",
+          "title": "Article 5 — Principes relatifs au traitement",
+          "text": "Les données à caractère personnel doivent être traitées de manière licite, loyale et transparente. Elles doivent être collectées pour des finalités déterminées, explicites et légitimes, adéquates, pertinentes et limitées à ce qui est nécessaire. Elles doivent être exactes, conservées pendant une durée n'excédant pas celle nécessaire et protégées par des mesures appropriées."
+        }
+      ],
+      "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+      "caution": "Ce résultat est un pré-diagnostic automatique. Une mention détectée ne prouve pas la conformité et une information non repérée ne prouve pas une violation. Une revue humaine du contexte complet est indispensable."
+    }
+  },
+  {
+    "id": "3ddc36ab",
+    "name": "01_Privacy Notice job applicants.pdf",
+    "date": "06/12/2026 10:11",
+    "score": 17,
+    "status": "À vérifier",
+    "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+    "result": {
+      "score": 17,
+      "findings": [
+        {
+          "criterion": "Finalités du traitement",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Base légale",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Durée de conservation",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Destinataires",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Droits des personnes",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Contact du responsable",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        }
+      ],
+      "references": [
+        {
+          "id": "RGPD Art. 13",
+          "title": "Article 13 — Informations à fournir lorsque les données sont collectées auprès de la personne",
+          "text": "Lorsque des données personnelles sont collectées auprès de la personne concernée, le responsable fournit notamment son identité et ses coordonnées, les finalités et la base juridique du traitement, les destinataires, la durée de conservation ou les critères utilisés, les droits de la personne et le droit d'introduire une réclamation auprès d'une autorité de contrôle."
+        },
+        {
+          "id": "RGPD Art. 12",
+          "title": "Article 12 — Transparence et modalités",
+          "text": "Le responsable du traitement prend des mesures appropriées pour fournir les informations visées aux articles 13 et 14 et procéder à toute communication au titre des articles 15 à 22 de façon concise, transparente, compréhensible et aisément accessible, en des termes clairs et simples."
+        },
+        {
+          "id": "RGPD Art. 6",
+          "title": "Article 6 — Licéité du traitement",
+          "text": "Le traitement n'est licite que si, et dans la mesure où, au moins une base juridique s'applique : consentement, exécution d'un contrat, obligation légale, intérêts vitaux, mission d'intérêt public ou intérêts légitimes, sous réserve des conditions prévues par le règlement."
+        },
+        {
+          "id": "RGPD Art. 5",
+          "title": "Article 5 — Principes relatifs au traitement",
+          "text": "Les données à caractère personnel doivent être traitées de manière licite, loyale et transparente. Elles doivent être collectées pour des finalités déterminées, explicites et légitimes, adéquates, pertinentes et limitées à ce qui est nécessaire. Elles doivent être exactes, conservées pendant une durée n'excédant pas celle nécessaire et protégées par des mesures appropriées."
+        }
+      ],
+      "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+      "caution": "Ce résultat est un pré-diagnostic automatique. Une mention détectée ne prouve pas la conformité et une information non repérée ne prouve pas une violation. Une revue humaine du contexte complet est indispensable."
+    }
+  },
+  {
+    "id": "e430875c",
+    "name": "01_Privacy Notice job applicants.pdf",
+    "date": "06/12/2026 10:11",
+    "score": 17,
+    "status": "À vérifier",
+    "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+    "result": {
+      "score": 17,
+      "findings": [
+        {
+          "criterion": "Finalités du traitement",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Base légale",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Durée de conservation",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Destinataires",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Droits des personnes",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Contact du responsable",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        }
+      ],
+      "references": [
+        {
+          "id": "RGPD Art. 13",
+          "title": "Article 13 — Informations à fournir lorsque les données sont collectées auprès de la personne",
+          "text": "Lorsque des données personnelles sont collectées auprès de la personne concernée, le responsable fournit notamment son identité et ses coordonnées, les finalités et la base juridique du traitement, les destinataires, la durée de conservation ou les critères utilisés, les droits de la personne et le droit d'introduire une réclamation auprès d'une autorité de contrôle."
+        },
+        {
+          "id": "RGPD Art. 12",
+          "title": "Article 12 — Transparence et modalités",
+          "text": "Le responsable du traitement prend des mesures appropriées pour fournir les informations visées aux articles 13 et 14 et procéder à toute communication au titre des articles 15 à 22 de façon concise, transparente, compréhensible et aisément accessible, en des termes clairs et simples."
+        },
+        {
+          "id": "RGPD Art. 6",
+          "title": "Article 6 — Licéité du traitement",
+          "text": "Le traitement n'est licite que si, et dans la mesure où, au moins une base juridique s'applique : consentement, exécution d'un contrat, obligation légale, intérêts vitaux, mission d'intérêt public ou intérêts légitimes, sous réserve des conditions prévues par le règlement."
+        },
+        {
+          "id": "RGPD Art. 5",
+          "title": "Article 5 — Principes relatifs au traitement",
+          "text": "Les données à caractère personnel doivent être traitées de manière licite, loyale et transparente. Elles doivent être collectées pour des finalités déterminées, explicites et légitimes, adéquates, pertinentes et limitées à ce qui est nécessaire. Elles doivent être exactes, conservées pendant une durée n'excédant pas celle nécessaire et protégées par des mesures appropriées."
+        }
+      ],
+      "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+      "caution": "Ce résultat est un pré-diagnostic automatique. Une mention détectée ne prouve pas la conformité et une information non repérée ne prouve pas une violation. Une revue humaine du contexte complet est indispensable."
+    }
+  },
+  {
+    "id": "566a412b",
+    "name": "06_Privacy notice visitors.pdf",
+    "date": "06/12/2026 10:10",
+    "score": 17,
+    "status": "À vérifier",
+    "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+    "result": {
+      "score": 17,
+      "findings": [
+        {
+          "criterion": "Finalités du traitement",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Base légale",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Durée de conservation",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Destinataires",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Droits des personnes",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Contact du responsable",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        }
+      ],
+      "references": [
+        {
+          "id": "RGPD Art. 13",
+          "title": "Article 13 — Informations à fournir lorsque les données sont collectées auprès de la personne",
+          "text": "Lorsque des données personnelles sont collectées auprès de la personne concernée, le responsable fournit notamment son identité et ses coordonnées, les finalités et la base juridique du traitement, les destinataires, la durée de conservation ou les critères utilisés, les droits de la personne et le droit d'introduire une réclamation auprès d'une autorité de contrôle."
+        },
+        {
+          "id": "RGPD Art. 6",
+          "title": "Article 6 — Licéité du traitement",
+          "text": "Le traitement n'est licite que si, et dans la mesure où, au moins une base juridique s'applique : consentement, exécution d'un contrat, obligation légale, intérêts vitaux, mission d'intérêt public ou intérêts légitimes, sous réserve des conditions prévues par le règlement."
+        },
+        {
+          "id": "RGPD Art. 5",
+          "title": "Article 5 — Principes relatifs au traitement",
+          "text": "Les données à caractère personnel doivent être traitées de manière licite, loyale et transparente. Elles doivent être collectées pour des finalités déterminées, explicites et légitimes, adéquates, pertinentes et limitées à ce qui est nécessaire. Elles doivent être exactes, conservées pendant une durée n'excédant pas celle nécessaire et protégées par des mesures appropriées."
+        },
+        {
+          "id": "RGPD Art. 12",
+          "title": "Article 12 — Transparence et modalités",
+          "text": "Le responsable du traitement prend des mesures appropriées pour fournir les informations visées aux articles 13 et 14 et procéder à toute communication au titre des articles 15 à 22 de façon concise, transparente, compréhensible et aisément accessible, en des termes clairs et simples."
+        }
+      ],
+      "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+      "caution": "Ce résultat est un pré-diagnostic automatique. Une mention détectée ne prouve pas la conformité et une information non repérée ne prouve pas une violation. Une revue humaine du contexte complet est indispensable."
+    }
+  },
+  {
+    "id": "40d3f031",
+    "name": "06_Privacy notice visitors.pdf",
+    "date": "06/12/2026 10:09",
+    "score": 17,
+    "status": "À vérifier",
+    "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+    "result": {
+      "score": 17,
+      "findings": [
+        {
+          "criterion": "Finalités du traitement",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Base légale",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Durée de conservation",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Destinataires",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Droits des personnes",
+          "status": "Information non repérée",
+          "level": "review",
+          "explanation": "Aucune mention claire n'a été repérée automatiquement ; une vérification humaine est nécessaire."
+        },
+        {
+          "criterion": "Contact du responsable",
+          "status": "Mention repérée",
+          "level": "ok",
+          "explanation": "Des termes liés à ce critère apparaissent dans le document."
+        }
+      ],
+      "references": [
+        {
+          "id": "RGPD Art. 13",
+          "title": "Article 13 — Informations à fournir lorsque les données sont collectées auprès de la personne",
+          "text": "Lorsque des données personnelles sont collectées auprès de la personne concernée, le responsable fournit notamment son identité et ses coordonnées, les finalités et la base juridique du traitement, les destinataires, la durée de conservation ou les critères utilisés, les droits de la personne et le droit d'introduire une réclamation auprès d'une autorité de contrôle."
+        },
+        {
+          "id": "RGPD Art. 6",
+          "title": "Article 6 — Licéité du traitement",
+          "text": "Le traitement n'est licite que si, et dans la mesure où, au moins une base juridique s'applique : consentement, exécution d'un contrat, obligation légale, intérêts vitaux, mission d'intérêt public ou intérêts légitimes, sous réserve des conditions prévues par le règlement."
+        },
+        {
+          "id": "RGPD Art. 5",
+          "title": "Article 5 — Principes relatifs au traitement",
+          "text": "Les données à caractère personnel doivent être traitées de manière licite, loyale et transparente. Elles doivent être collectées pour des finalités déterminées, explicites et légitimes, adéquates, pertinentes et limitées à ce qui est nécessaire. Elles doivent être exactes, conservées pendant une durée n'excédant pas celle nécessaire et protégées par des mesures appropriées."
+        },
+        {
+          "id": "RGPD Art. 12",
+          "title": "Article 12 — Transparence et modalités",
+          "text": "Le responsable du traitement prend des mesures appropriées pour fournir les informations visées aux articles 13 et 14 et procéder à toute communication au titre des articles 15 à 22 de façon concise, transparente, compréhensible et aisément accessible, en des termes clairs et simples."
+        }
+      ],
+      "summary": "1 critères sur 6 présentent une mention détectable dans le texte fourni.",
+      "caution": "Ce résultat est un pré-diagnostic automatique. Une mention détectée ne prouve pas la conformité et une information non repérée ne prouve pas une violation. Une revue humaine du contexte complet est indispensable."
+    }
+  }
+]
