@@ -90,35 +90,39 @@ flowchart TD
 
 ## 🖥️ Application Screenshots
 
+## 🖥️ Application Screenshots
+
 ### 1. Dashboard
 
 <p align="center">
-  <img src="docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="90%">
+  <img src="PRIVACHECK/assets/dashboard.png" alt="PRIVACHECK Dashboard" width="90%">
 </p>
 
 ### 2. Audits
 
 <p align="center">
-  <img src="docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="90%">
+  <img src="PRIVACHECK/assets/audits.png" alt="PRIVACHECK Audits" width="90%">
 </p>
 
 ### 3. Audit Details
 
 <p align="center">
-  <img src="docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="90%">
+  <img src="PRIVACHECK/assets/%2Baudits.png" alt="PRIVACHECK Audit Details" width="90%">
 </p>
 
 ### 4. GDPR Chatbot
 
 <p align="center">
-  <img src="docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="90%">
+  <img src="PRIVACHECK/assets/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="90%">
 </p>
 
 ### 5. Regulatory Corpus
 
 <p align="center">
-  <img src="docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="90%">
+  <img src="PRIVACHECK/assets/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="90%">
 </p>
+
+
 ## 🛠️ Technology Stack
 
 | **Category**         | **Technologies**                      |
