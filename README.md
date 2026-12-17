@@ -189,8 +189,5 @@ PRIVACHECK/
 
 
 
-<p align="center">   <strong>Ameni Rattouli\</strong> </p>
-
-<p align="center">   Data Science & Software Development Student </p>
 
 
