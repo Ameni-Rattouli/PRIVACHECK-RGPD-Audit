@@ -95,31 +95,31 @@ flowchart TD
 ### 1. Dashboard
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="100%" />
+&#x20; \<img src="docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="90%" />
 \</p>
 
 ### 2. Audits
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="100%" />
+&#x20; \<img src="docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="90%" />
 \</p>
 
 ### 3. Audit Details
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="100%" />
+&#x20; \<img src="docs/screenshots/+audits.png" alt="PRIVACHECK Audit Details" width="90%" />
 \</p>
 
 ### 4. GDPR Chatbot
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="100%" />
+&#x20; \<img src="docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="90%" />
 \</p>
 
 ### 5. Regulatory Corpus
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="100%" />
+&#x20; \<img src="docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="90%" />
 \</p>
 
 ---
@@ -188,7 +188,6 @@ PRIVACHECK/
 
 ---
 
-## 👩‍💻 Author
 
 **Ameni Rattouli**
 
