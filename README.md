@@ -7,11 +7,11 @@
 &#x20; <img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" >
 &#x20; <img src="[https://img.shields.io/badge/RAG-AI%20Powered-6C63FF?style=for-the-badge](https://img.shields.io/badge/RAG-AI%20Powered-6C63FF?style=for-the-badge)" >
 &#x20; <img src="[https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge](https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge)" >
-</p>
+<p>
 
 <p align="center">
 &#x20; An intelligent platform that helps analyze privacy policies, identify potential GDPR compliance issues, and answer regulatory questions using Retrieval-Augmented Generation (RAG).
-</p>
+<p>
 
 
 ## ✨ Overview
@@ -90,6 +90,32 @@ flowchart TD
 - Store GDPR-related documents.
 - Extract and process document content.
 - Prepare information for retrieval.
+
+
+Application Screenshots
+
+1. Dashboard
+
+<p align="center">   <img src="docs/screenshots/dashboard.png" alt="PRIVACHECK Dashboard" width="100%" > <p>
+
+2. Audits
+
+<p align="center">   <img src="docs/screenshots/audits.png" alt="PRIVACHECK Audits" width="100%" > <p>
+
+3. Audit Details
+
+<p align="center">   <img src="docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="100%" > <p>
+
+4. GDPR Chatbot
+
+<p align="center">   <img src="docs/screenshots/chatbot.png" alt="PRIVACHECK GDPR Chatbot" width="100%" > <p>
+
+5. Regulatory Corpus
+
+<p align="center">
+  <img src="docs/screenshots/corpus.png" alt="PRIVACHECK Regulatory Corpus" width="100%" >
+<p>
+
 
 ## 🛠️ Technology Stack
 
