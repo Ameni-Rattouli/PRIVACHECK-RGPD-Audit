@@ -2,16 +2,9 @@
 
 ### AI-Powered GDPR Compliance Audit & Assistance Platform
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI" />
-&#x20; \<img src="[https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge](https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge)" alt="Hybrid RAG" />
-&#x20; \<img src="[https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge](https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge)" alt="GDPR" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI" />   \<img src="[https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge](https://img.shields.io/badge/Hybrid_RAG-AI_Powered-6C63FF?style=for-the-badge)" alt="Hybrid RAG" />   \<img src="[https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge](https://img.shields.io/badge/GDPR-Compliance-2563EB?style=for-the-badge)" alt="GDPR" /> \</p>
 
-\<p align="center">
-&#x20; An intelligent platform that helps analyze privacy policies, identify potential GDPR compliance issues, and answer regulatory questions using Retrieval-Augmented Generation (RAG).
-\</p>
+\<p align="center">   An intelligent platform that helps analyze privacy policies, identify potential GDPR compliance issues, and answer regulatory questions using Retrieval-Augmented Generation (RAG). \</p>
 
 ---
 
@@ -107,7 +100,7 @@ flowchart TD
 ### 3. Audit Details
 
 \<p align="center">
-&#x20; \<img src="docs/screenshots/+audits.png" alt="PRIVACHECK Audit Details" width="90%" />
+&#x20; \<img src="docs/screenshots/%2Baudits.png" alt="PRIVACHECK Audit Details" width="90%" />
 \</p>
 
 ### 4. GDPR Chatbot
@@ -188,15 +181,25 @@ PRIVACHECK/
 
 ---
 
+## 👩‍💻 Author
 
-**Ameni Rattouli**
+\<p align="center">
+&#x20; \<strong>Ameni Rattouli\</strong>
+\</p>
 
-Data Science & Software Development Student
+\<p align="center">
+&#x20; Data Science & Software Development Student
+\</p>
 
-\<p align="center">   \<a href="[https://github.com/Ameni-Rattouli](https://github.com/Ameni-Rattouli)">     \<img src="[https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/ameni-rattouli-168b07278/](https://www.linkedin.com/in/ameni-rattouli-168b07278/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/Ameni-Rattouli](https://github.com/Ameni-Rattouli)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/ameni-rattouli-168b07278/](https://www.linkedin.com/in/ameni-rattouli-168b07278/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Profile" />
+&#x20; \</a>
+\</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>PRIVACHECK\</b> · Making GDPR understanding smarter with AI.
-\</p>
+\<p align="center">   \<strong>PRIVACHECK\</strong>   \<br />   Making GDPR understanding smarter with AI. \</p>
