@@ -187,12 +187,10 @@ PRIVACHECK/
 
 ---
 
-## 👩‍💻 Author
+
 
 <p align="center">   <strong>Ameni Rattouli\</strong> </p>
 
 <p align="center">   Data Science & Software Development Student </p>
 
-<p align="center">   <a href="[https://github.com/Ameni-Rattouli](https://github.com/Ameni-Rattouli)">     <img src="[https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Ameni--Rattouli-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Profile" />   </a>   <a href="[https://www.linkedin.com/in/ameni-rattouli-168b07278/](https://www.linkedin.com/in/ameni-rattouli-168b07278/)">     <img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn Profile" />   </a> </p>
 
----
